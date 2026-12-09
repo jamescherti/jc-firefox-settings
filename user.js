@@ -150,6 +150,7 @@ user_pref("services.sync.prefs.sync.privacy.trackingprotection.fingerprinting.en
 user_pref("browser.tabs.firefox-view", false);
 user_pref("browser.tabs.firefox-view-next", false);
 
+// TODO remove comment
 // Disable Web Notifications and Push API.
 //
 // Benefit: Web applications like Gmail and Reddit use Service Workers and the
@@ -160,9 +161,13 @@ user_pref("browser.tabs.firefox-view-next", false);
 //
 // Tradeoff: You will not receive desktop notifications for new emails in Gmail
 // or new replies on Reddit.
-user_pref("dom.webnotifications.enabled", false);
-user_pref("dom.webnotifications.serviceworker.enabled", false);
-user_pref("dom.push.enabled", false);
+// user_pref("dom.webnotifications.enabled", false);
+// user_pref("dom.webnotifications.serviceworker.enabled", false);
+// user_pref("dom.push.enabled", false);
+
+user_pref("dom.webnotifications.enabled", true);
+user_pref("dom.webnotifications.serviceworker.enabled", true);
+user_pref("dom.push.enabled", true);
 
 // UI: Disable displaying:
 // "You must enable DRM to play some audio or video on this page."
